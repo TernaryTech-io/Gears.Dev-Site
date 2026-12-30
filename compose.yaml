@@ -1,0 +1,9 @@
+services:
+  web:
+    build: .
+    image: gears-dev
+    init: true
+    ports:
+      # PORT picks the port on this machine: PORT=8080 docker compose up
+      - "${PORT:-3000}:3000"
+    restart: unless-stopped

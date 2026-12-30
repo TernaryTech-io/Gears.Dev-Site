@@ -1,0 +1,25 @@
+.git
+.gitignore
+.next
+out
+build
+coverage
+node_modules
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+
+# Secrets don't belong in an image: pass them when the container starts.
+.env*
+*.pem
+
+.vercel
+.vscode
+.idea
+.DS_Store
+
+Dockerfile
+.dockerignore
+compose.yaml
+*.md
+scripts

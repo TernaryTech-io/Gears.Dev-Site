@@ -10,6 +10,16 @@ npm run typecheck
 npm run lint
 ```
 
+## Docker
+
+```
+docker compose up --build -d    # http://localhost:3000
+docker compose down
+```
+
+Set `PORT` to use another port on your machine. The build needs internet access, to install packages
+and download the fonts.
+
 ## Where things are
 
 | Path | What |
